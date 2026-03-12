@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Especificaciones del Proyecto: NexusPro
 
 ## 1. Contexto General
@@ -39,3 +40,6 @@ NexusPro es una plataforma de gestión empresarial. El objetivo es un MVP funcio
     - [cite_start]Botones principales en azul con texto blanco[cite: 10, 34, 47, 111].
     - [cite_start]Tabla de usuarios con filas alternadas y badges de colores para género (Azul/Rosa)[cite: 78, 88].
 - [cite_start]**Fidelidad:** El desarrollo debe seguir la jerarquía visual del PDF, manteniendo los textos exactos de los encabezados y placeholders[cite: 3, 27, 41, 97].
+=======
+# NexusReact
+>>>>>>> 84293512f40e82c313e8690b8d8e813e8bee3a08
