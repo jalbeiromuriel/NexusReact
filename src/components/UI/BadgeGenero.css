@@ -1,0 +1,23 @@
+.badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.badge-masculino {
+  background-color: #007bff;
+  color: white;
+}
+
+.badge-femenino {
+  background-color: #e91e63;
+  color: white;
+}
+
+.badge-otro {
+  background-color: #6c757d;
+  color: white;
+}

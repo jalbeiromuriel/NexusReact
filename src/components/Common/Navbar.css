@@ -1,0 +1,110 @@
+.navbar {
+  background-color: #1a1a1a;
+  padding: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: white;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.3s ease;
+}
+
+.navbar-logo:hover {
+  color: #007bff;
+}
+
+.logo-icon {
+  font-size: 28px;
+}
+
+.navbar-menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-item {
+  position: relative;
+}
+
+.navbar-link {
+  color: #ccc;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar-link:hover {
+  color: #007bff;
+}
+
+.navbar-auth {
+  display: flex;
+  gap: 15px;
+}
+
+.navbar-link-auth {
+  padding: 8px 16px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.navbar-link-auth.login {
+  color: #007bff;
+  border: 2px solid #007bff;
+}
+
+.navbar-link-auth.login:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+.navbar-link-auth.register {
+  background-color: #007bff;
+  color: white;
+}
+
+.navbar-link-auth.register:hover {
+  background-color: #0056b3;
+}
+
+@media (max-width: 768px) {
+  .navbar-container {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .navbar-menu {
+    flex-wrap: wrap;
+    gap: 15px;
+    order: 3;
+    width: 100%;
+  }
+
+  .navbar-auth {
+    order: 2;
+  }
+}

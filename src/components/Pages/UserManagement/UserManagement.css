@@ -1,0 +1,19 @@
+.management-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 100vh;
+}
+
+.management-container h2 {
+  color: #333;
+  margin-bottom: 30px;
+  text-align: center;
+  font-size: 32px;
+}
+
+.management-container hr {
+  border: none;
+  border-top: 2px solid #e0e0e0;
+  margin: 40px 0;
+}

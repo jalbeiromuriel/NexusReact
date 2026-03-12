@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "nombre": "Juan",
+      "apellido": "Pérez",
+      "email": "juan.perez@email.com",
+      "telefono": "3001234567",
+      "genero": "Masculino",
+      "departamento": "Sistemas",
+      "salario": "3500000"
+    },
+    {
+      "id": "2",
+      "nombre": "María",
+      "apellido": "González",
+      "email": "maria.gonzalez@email.com",
+      "telefono": "3107654321",
+      "genero": "Masculino",
+      "departamento": "Recursos Humanos",
+      "salario": "4200000"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
